@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="BehRotate" format=3 uid="uid://bcu05lll4uvhb"]
+
+[ext_resource type="Script" uid="uid://d3f2i2l2t05pf" path="res://scripts/behaviors/rotate.gd" id="1_up5aj"]
+
+[resource]
+script = ExtResource("1_up5aj")
+speed = 0.6
+metadata/_custom_type_script = "uid://d3f2i2l2t05pf"

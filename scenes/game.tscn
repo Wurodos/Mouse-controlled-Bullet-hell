@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://bx5e72wf2p277"]
+
+[ext_resource type="PackedScene" uid="uid://bipc0161ts24p" path="res://scenes/sub/player.tscn" id="1_uwrxv"]
+[ext_resource type="PackedScene" uid="uid://b3l054ckuyl15" path="res://scenes/sub/bullet.tscn" id="4_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://6ujk5pcqy1y5" path="res://scenes/stage1/stage_one.tscn" id="4_p57ef"]
+[ext_resource type="Script" uid="uid://wdtbt3eg7l3d" path="res://scripts/bullets/bullet_pool.gd" id="5_iywne"]
+[ext_resource type="Texture2D" uid="uid://dvapb6617jibx" path="res://images/icons/health.png" id="6_p57ef"]
+[ext_resource type="Script" uid="uid://bf8pweypd4tn8" path="res://scripts/ui/health.gd" id="8_0tnpc"]
+
+[node name="Game" type="Node2D" unique_id=1333204476]
+
+[node name="Player" parent="." unique_id=1067669516 instance=ExtResource("1_uwrxv")]
+position = Vector2(184, 591)
+speed_normal = 3.0
+speed_focus = 1.5
+
+[node name="BulletPool" type="Node2D" parent="." unique_id=648128799]
+position = Vector2(-797, -245)
+script = ExtResource("5_iywne")
+bullet_base = ExtResource("4_lbhrr")
+max_bullets = 1000
+
+[node name="StageOne" parent="." unique_id=200671362 instance=ExtResource("4_p57ef")]
+
+[node name="GUI" type="CanvasLayer" parent="." unique_id=1029365697]
+layer = 3
+
+[node name="SidePanel" type="Control" parent="GUI" unique_id=1339748348]
+layout_mode = 3
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -327.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="BG" type="ColorRect" parent="GUI/SidePanel" unique_id=1584373679]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.4390491, 0.43904912, 0.43904912, 1)
+
+[node name="Health" type="Control" parent="GUI/SidePanel" unique_id=257065933]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 121.0
+grow_horizontal = 2
+script = ExtResource("8_0tnpc")
+health = 5
+
+[node name="Container" type="HBoxContainer" parent="GUI/SidePanel/Health" unique_id=1586045008]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -41.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="HealthIcon" type="TextureRect" parent="GUI/SidePanel/Health/Container" unique_id=229032243]
+layout_mode = 2
+texture = ExtResource("6_p57ef")
+expand_mode = 2
+
+[node name="HealthIcon2" type="TextureRect" parent="GUI/SidePanel/Health/Container" unique_id=534834657]
+layout_mode = 2
+texture = ExtResource("6_p57ef")
+expand_mode = 2
+
+[node name="HealthIcon3" type="TextureRect" parent="GUI/SidePanel/Health/Container" unique_id=1595386614]
+layout_mode = 2
+texture = ExtResource("6_p57ef")
+expand_mode = 2
+
+[node name="HealthIcon4" type="TextureRect" parent="GUI/SidePanel/Health/Container" unique_id=2115770186]
+layout_mode = 2
+texture = ExtResource("6_p57ef")
+expand_mode = 2
+
+[node name="HealthIcon5" type="TextureRect" parent="GUI/SidePanel/Health/Container" unique_id=2006274753]
+layout_mode = 2
+texture = ExtResource("6_p57ef")
+expand_mode = 2

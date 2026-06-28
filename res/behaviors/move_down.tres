@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="BehMoveDirection" format=3 uid="uid://47ndrdjr07ex"]
+
+[ext_resource type="Script" uid="uid://botbfgbrn64x7" path="res://scripts/behaviors/move_to.gd" id="1_hjuos"]
+
+[resource]
+script = ExtResource("1_hjuos")
+velocity = Vector2(0, 30)
+metadata/_custom_type_script = "uid://botbfgbrn64x7"

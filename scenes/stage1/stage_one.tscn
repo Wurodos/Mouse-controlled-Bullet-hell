@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://6ujk5pcqy1y5"]
+
+[ext_resource type="Script" uid="uid://xgej6spn1rlk" path="res://scripts/bullets/pattern_manager.gd" id="1_pn8fs"]
+[ext_resource type="Script" uid="uid://c8224ptvchlck" path="res://scripts/enemies/enemy_manager.gd" id="3_olpyp"]
+[ext_resource type="Script" uid="uid://ddaj4n1k0fy2p" path="res://scripts/enemies/enemy.gd" id="4_aw31f"]
+[ext_resource type="Texture2D" uid="uid://r3qm4i140x44" path="res://images/characters/ty.png" id="4_pn8fs"]
+[ext_resource type="Script" uid="uid://du6lesmewjyv7" path="res://scripts/behaviors/behavior.gd" id="5_6ml83"]
+[ext_resource type="Resource" uid="uid://47ndrdjr07ex" path="res://res/behaviors/move_down.tres" id="6_w8ag6"]
+
+[node name="StageOne" type="Node2D" unique_id=200671362]
+
+[node name="PatternManager" type="Node2D" parent="." unique_id=1987509135]
+script = ExtResource("1_pn8fs")
+
+[node name="EnemyManager" type="Node2D" parent="." unique_id=1164582049]
+script = ExtResource("3_olpyp")
+
+[node name="Enemy" type="Node2D" parent="EnemyManager" unique_id=175163272]
+position = Vector2(362, 121)
+script = ExtResource("4_aw31f")
+health = 1
+behaviors = Array[ExtResource("5_6ml83")]([ExtResource("6_w8ag6")])
+collision_dist = 20.0
+
+[node name="Sprite2D" type="Sprite2D" parent="EnemyManager/Enemy" unique_id=568451657]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_pn8fs")

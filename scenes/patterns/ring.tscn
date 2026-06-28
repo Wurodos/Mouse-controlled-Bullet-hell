@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://reuwkscke1fn"]
+
+[ext_resource type="Script" uid="uid://b4h3k51g2aijh" path="res://scripts/bullets/ring.gd" id="1_cc8mc"]
+
+[node name="Rings" type="Node2D" unique_id=99595401]
+script = ExtResource("1_cc8mc")
+speed = 50.0
+angle_gap = 24.0
+delay = 0.5

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://co554ty182tr5"]
+
+[ext_resource type="Texture2D" uid="uid://ddb8hw8k74xuj" path="res://images/shot/shot.png" id="1_ok8eq"]
+
+[node name="Shot" type="Node2D" unique_id=1530960220]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1086779667]
+self_modulate = Color(1, 1, 1, 0.5372549)
+z_index = -1
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_ok8eq")

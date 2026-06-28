@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bipc0161ts24p"]
+
+[ext_resource type="Script" uid="uid://bgahgbg5u1n2t" path="res://scripts/controls/player.gd" id="1_cysaj"]
+[ext_resource type="Texture2D" uid="uid://cirxx07v7r844" path="res://images/characters/player.png" id="2_sl3i6"]
+[ext_resource type="PackedScene" uid="uid://co554ty182tr5" path="res://scenes/sub/shot.tscn" id="3_sl3i6"]
+
+[sub_resource type="Gradient" id="Gradient_cysaj"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[node name="Player" type="Node2D" unique_id=1067669516 node_paths=PackedStringArray("death_particle")]
+scale = Vector2(0.35, 0.35)
+script = ExtResource("1_cysaj")
+shot_prefab = ExtResource("3_sl3i6")
+death_particle = NodePath("Death/DeathParticles")
+speed_normal = 400.0
+speed_focus = 200.0
+invincibility = 1.0
+shoot_cooldown = 0.1
+shot_speed = 400.0
+
+[node name="Shots" type="Node" parent="." unique_id=816118945]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=534173886]
+texture = ExtResource("2_sl3i6")
+
+[node name="Death" type="Node" parent="." unique_id=240303807]
+
+[node name="DeathParticles" type="CPUParticles2D" parent="Death" unique_id=1570372371]
+scale = Vector2(0.5, 0.5)
+emitting = false
+amount = 32
+one_shot = true
+speed_scale = 2.0
+explosiveness = 1.0
+emission_shape = 1
+emission_sphere_radius = 0.01
+direction = Vector2(1, 1)
+spread = 0.0
+gravity = Vector2(0, 0)
+radial_accel_max = 100.0
+scale_amount_min = 16.0
+scale_amount_max = 16.0
+color = Color(1, 0.24313726, 0.36078432, 1)
+color_ramp = SubResource("Gradient_cysaj")

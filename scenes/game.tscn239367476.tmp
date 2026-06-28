@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bx5e72wf2p277"]
+
+[ext_resource type="PackedScene" uid="uid://bipc0161ts24p" path="res://scenes/sub/player.tscn" id="1_uwrxv"]
+[ext_resource type="Script" uid="uid://xgej6spn1rlk" path="res://scripts/bullets/pattern_manager.gd" id="2_lnu2h"]
+[ext_resource type="Script" uid="uid://b4h3k51g2aijh" path="res://scripts/bullets/ring.gd" id="2_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://b3l054ckuyl15" path="res://scenes/sub/bullet.tscn" id="4_lbhrr"]
+
+[node name="Game" type="Node2D" unique_id=1333204476]
+
+[node name="Player" parent="." unique_id=1067669516 instance=ExtResource("1_uwrxv")]
+position = Vector2(184, 591)
+
+[node name="PatternManager" type="Node2D" parent="." unique_id=1643786319]
+script = ExtResource("2_lnu2h")
+
+[node name="Rings" type="Node2D" parent="PatternManager" unique_id=720837982]
+position = Vector2(407, 283)
+script = ExtResource("2_yqjtg")
+speed = 100.0
+angle_gap = 36.0
+bullet_base = ExtResource("4_lbhrr")
+
+[node name="Rings2" type="Node2D" parent="PatternManager" unique_id=349937085]
+position = Vector2(407, 283)
+script = ExtResource("2_yqjtg")
+speed = 100.0
+angle_gap = 36.0
+bullet_base = ExtResource("4_lbhrr")
+delay = 1.0
+
+[node name="Rings3" type="Node2D" parent="PatternManager" unique_id=911878622]
+position = Vector2(407, 283)
+script = ExtResource("2_yqjtg")
+speed = 100.0
+angle_gap = 36.0
+bullet_base = ExtResource("4_lbhrr")
+delay = 2.0
